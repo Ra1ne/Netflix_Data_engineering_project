@@ -1,2 +1,1 @@
-# Netflix_Data_engineering_project
-How Netflix works with live data and streaming continuously
+# Netflix_Azure_Data_Engineering_Project
